@@ -1,4 +1,4 @@
-const API_BASE_URL = "https://172.24.186.28";
+const API_BASE_URL = "https://blade-staunch-rosy.ngrok-free.dev";
 
 const $ = s => document.querySelector(s);
 const authBox = $("#auth"), gameBox = $("#game"), authMsg = $("#authMsg");
@@ -9,7 +9,11 @@ async function api(url, opts = {}) {
     const r = await fetch(API_BASE_URL + url, {
       mode: "cors",
       credentials: "include",
-      headers: { "Content-Type": "application/json", ...(opts.headers || {}) },
+      headers: {
+        "Content-Type": "application/json",
+        "ngrok-skip-browser-warning": "true",
+        ...(opts.headers || {})
+      },
       ...opts
     });
     let data = {};
@@ -18,7 +22,7 @@ async function api(url, opts = {}) {
     return data;
   } catch (err) {
     if (err.message === "Failed to fetch") {
-      throw new Error("Gagal terhubung ke server API (Cek SSL/HTTPS, CORS, atau pastikan server VPS aktif).");
+      throw new Error("Gagal terhubung ke server API (Cek CORS backend atau pastikan server & ngrok aktif).");
     }
     throw err;
   }
