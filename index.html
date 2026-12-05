@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="CART3R Gacha adalah demo koleksi virtual gratis untuk bersenang-senang.">
+<title>CART3R Gacha | Demo Hiburan</title><link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<div class="notice">⚠ HANYA UNTUK BERSENANG-SENANG. INI DEMO, BUKAN PERMAINAN UANG ASLI.</div>
+<header><div class="brand">CART3R<span> GACHA</span></div><div id="account" class="muted">Belum masuk</div></header>
+<main>
+<section class="hero"><p class="eyebrow">VIRTUAL COLLECTION • 16 TINGKAT</p><h1>Koleksi keberuntunganmu.</h1><p>Demo gacha gratis dengan poin virtual. Tidak ada deposit uang asli, penarikan, pembelian, atau hadiah bernilai uang.</p></section>
+<section id="auth" class="panel">
+<div class="tabs"><button class="tab active" data-tab="login">Masuk</button><button class="tab" data-tab="register">Buat akun</button></div>
+<form id="loginForm"><label>Email atau nama pengguna<input name="login" required autocomplete="username"></label><label>Kata sandi<input name="password" type="password" required autocomplete="current-password"></label><button class="primary">Masuk</button></form>
+<form id="registerForm" hidden><label>Nama pengguna<input name="username" required minlength="3" maxlength="32"></label><label>Email<input name="email" type="email" required></label><label>Kata sandi (min. 10 karakter)<input name="password" type="password" required minlength="10"></label><button class="primary">Daftar dan kirim verifikasi</button></form>
+<p id="authMsg" class="message" aria-live="polite"></p>
+</section>
+<section id="game" class="panel" hidden>
+<div class="userline"><div><small>AKUN</small><strong id="username">-</strong></div><div><small>POIN VIRTUAL</small><strong id="points">0</strong></div><button id="logout" class="ghost">Keluar</button></div>
+<div class="machine"><div class="reels"><div id="reel1">❔</div><div id="reel2">❔</div><div id="reel3">❔</div></div><button id="pull" class="primary big">PUTAR DEMO · 10 POIN</button><p id="result" class="message">Setiap putaran hanya simulasi hiburan.</p></div>
+<div class="sectionhead"><h2>16 tingkat koleksi</h2><span>Probabilitas transparan</span></div><div id="tiers" class="tiers"></div>
+<div class="sectionhead"><h2>Riwayat koleksi</h2></div><div id="history" class="history">Belum ada riwayat.</div>
+</section>
+<footer>© 2026 CART3R.JAILBREAK · Demo poin tidak dapat diperjualbelikan atau ditukar uang.</footer>
+</main><script src="/app.js"></script>
+</body></html>
